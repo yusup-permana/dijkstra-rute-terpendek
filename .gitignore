@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# HTTP/Overpass cache & temporary OSM XML files
+cache/
+*.osm
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Catatan: folder outputs/ dan requirements.txt sengaja tidak diabaikan
+# agar grafik & tabel CSV benchmark tetap tersedia di repositori.

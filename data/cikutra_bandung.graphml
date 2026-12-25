@@ -1,0 +1,2127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d16" for="edge" attr.name="maxspeed" attr.type="string" />
+  <key id="d15" for="edge" attr.name="geometry" attr.type="string" />
+  <key id="d14" for="edge" attr.name="width" attr.type="string" />
+  <key id="d13" for="edge" attr.name="lanes" attr.type="string" />
+  <key id="d12" for="edge" attr.name="length" attr.type="string" />
+  <key id="d11" for="edge" attr.name="reversed" attr.type="string" />
+  <key id="d10" for="edge" attr.name="oneway" attr.type="string" />
+  <key id="d9" for="edge" attr.name="name" attr.type="string" />
+  <key id="d8" for="edge" attr.name="highway" attr.type="string" />
+  <key id="d7" for="edge" attr.name="osmid" attr.type="string" />
+  <key id="d6" for="node" attr.name="street_count" attr.type="string" />
+  <key id="d5" for="node" attr.name="x" attr.type="string" />
+  <key id="d4" for="node" attr.name="y" attr.type="string" />
+  <key id="d3" for="graph" attr.name="simplified" attr.type="string" />
+  <key id="d2" for="graph" attr.name="crs" attr.type="string" />
+  <key id="d1" for="graph" attr.name="created_with" attr.type="string" />
+  <key id="d0" for="graph" attr.name="created_date" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="1849960023">
+      <data key="d4">-6.9012498</data>
+      <data key="d5">107.6427893</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960027">
+      <data key="d4">-6.901235</data>
+      <data key="d5">107.6384633</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960028">
+      <data key="d4">-6.9013601</data>
+      <data key="d5">107.6411661</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="1849960113">
+      <data key="d4">-6.8995177</data>
+      <data key="d5">107.6381706</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="1849960186">
+      <data key="d4">-6.9005864</data>
+      <data key="d5">107.6416195</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="1849960202">
+      <data key="d4">-6.9034744</data>
+      <data key="d5">107.6403741</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="1849960213">
+      <data key="d4">-6.9053057</data>
+      <data key="d5">107.6430829</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960220">
+      <data key="d4">-6.8999563</data>
+      <data key="d5">107.6366288</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960227">
+      <data key="d4">-6.8985077</data>
+      <data key="d5">107.63734</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960252">
+      <data key="d4">-6.9016576</data>
+      <data key="d5">107.6413297</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960342">
+      <data key="d4">-6.9010818</data>
+      <data key="d5">107.6371803</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="1849960370">
+      <data key="d4">-6.8993278</data>
+      <data key="d5">107.6371418</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="1849960384">
+      <data key="d4">-6.8996218</data>
+      <data key="d5">107.6365303</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960425">
+      <data key="d4">-6.8992412</data>
+      <data key="d5">107.6364372</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960468">
+      <data key="d4">-6.902153</data>
+      <data key="d5">107.6415698</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960470">
+      <data key="d4">-6.9030233</data>
+      <data key="d5">107.638991</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="1849960478">
+      <data key="d4">-6.9009668</data>
+      <data key="d5">107.6415472</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960543">
+      <data key="d4">-6.9032364</data>
+      <data key="d5">107.639455</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960580">
+      <data key="d4">-6.9004874</data>
+      <data key="d5">107.6393209</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="1849960585">
+      <data key="d4">-6.9000471</data>
+      <data key="d5">107.6362886</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="1849960590">
+      <data key="d4">-6.9015386</data>
+      <data key="d5">107.6386596</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960592">
+      <data key="d4">-6.9026449</data>
+      <data key="d5">107.6405651</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960623">
+      <data key="d4">-6.9020538</data>
+      <data key="d5">107.6391962</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960676">
+      <data key="d4">-6.9006127</data>
+      <data key="d5">107.6370668</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960698">
+      <data key="d4">-6.9034478</data>
+      <data key="d5">107.642943</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="1849960702">
+      <data key="d4">-6.9008422</data>
+      <data key="d5">107.638238</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="2477162528">
+      <data key="d4">-6.8995613</data>
+      <data key="d5">107.6417839</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="2493820718">
+      <data key="d4">-6.899263</data>
+      <data key="d5">107.6367067</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="2493820719">
+      <data key="d4">-6.8989539</data>
+      <data key="d5">107.636653</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="2493836072">
+      <data key="d4">-6.8997473</data>
+      <data key="d5">107.6353978</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="3274539728">
+      <data key="d4">-6.9011119</data>
+      <data key="d5">107.6370737</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="3274539738">
+      <data key="d4">-6.9021842</data>
+      <data key="d5">107.6387917</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="3274539739">
+      <data key="d4">-6.9022197</data>
+      <data key="d5">107.6383863</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="3274539740">
+      <data key="d4">-6.9016398</data>
+      <data key="d5">107.6382944</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="3274539756">
+      <data key="d4">-6.9042614</data>
+      <data key="d5">107.6385443</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="3274560791">
+      <data key="d4">-6.9040651</data>
+      <data key="d5">107.6418823</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="3274560795">
+      <data key="d4">-6.9039932</data>
+      <data key="d5">107.6418311</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662843">
+      <data key="d4">-6.9030989</data>
+      <data key="d5">107.6403469</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662848">
+      <data key="d4">-6.9032081</data>
+      <data key="d5">107.6403771</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="5369662888">
+      <data key="d4">-6.901199</data>
+      <data key="d5">107.6404039</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662950">
+      <data key="d4">-6.9019589</data>
+      <data key="d5">107.642965</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="5369662951">
+      <data key="d4">-6.9018974</data>
+      <data key="d5">107.6426723</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662954">
+      <data key="d4">-6.9016281</data>
+      <data key="d5">107.6427138</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662956">
+      <data key="d4">-6.9013535</data>
+      <data key="d5">107.6414815</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662958">
+      <data key="d4">-6.9016417</data>
+      <data key="d5">107.641426</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662961">
+      <data key="d4">-6.9016464</data>
+      <data key="d5">107.6406681</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="5369662965">
+      <data key="d4">-6.9007972</data>
+      <data key="d5">107.640596</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662966">
+      <data key="d4">-6.9010473</data>
+      <data key="d5">107.6404703</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="5369662967">
+      <data key="d4">-6.901034</data>
+      <data key="d5">107.6410992</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="5369662972">
+      <data key="d4">-6.9002777</data>
+      <data key="d5">107.6394859</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662996">
+      <data key="d4">-6.9016527</data>
+      <data key="d5">107.6391561</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369662997">
+      <data key="d4">-6.9006399</data>
+      <data key="d5">107.639608</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369663004">
+      <data key="d4">-6.9015599</data>
+      <data key="d5">107.63892</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369663008">
+      <data key="d4">-6.9005455</data>
+      <data key="d5">107.6370527</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="5369663168">
+      <data key="d4">-6.9002647</data>
+      <data key="d5">107.6370177</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="6425989965">
+      <data key="d4">-6.8997339</data>
+      <data key="d5">107.6359514</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="6425989976">
+      <data key="d4">-6.9036591</data>
+      <data key="d5">107.6388757</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="7702091980">
+      <data key="d4">-6.8999888</data>
+      <data key="d5">107.6348095</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="7702414988">
+      <data key="d4">-6.8998424</data>
+      <data key="d5">107.6370639</data>
+      <data key="d6">4</data>
+    </node>
+    <node id="8414633650">
+      <data key="d4">-6.9002065</data>
+      <data key="d5">107.6386383</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="8414633653">
+      <data key="d4">-6.9001702</data>
+      <data key="d5">107.6378639</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="8414654966">
+      <data key="d4">-6.9004439</data>
+      <data key="d5">107.6361633</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="8893689856">
+      <data key="d4">-6.9018974</data>
+      <data key="d5">107.6398413</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="8893689857">
+      <data key="d4">-6.9020063</data>
+      <data key="d5">107.6398367</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="9153752979">
+      <data key="d4">-6.8997561</data>
+      <data key="d5">107.6378541</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9157282306">
+      <data key="d4">-6.8990895</data>
+      <data key="d5">107.6357136</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9751301664">
+      <data key="d4">-6.9002764</data>
+      <data key="d5">107.6369546</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9751301665">
+      <data key="d4">-6.9005453</data>
+      <data key="d5">107.6371081</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9751301666">
+      <data key="d4">-6.9006239</data>
+      <data key="d5">107.6370062</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9751301671">
+      <data key="d4">-6.9011185</data>
+      <data key="d5">107.6371946</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="9784407724">
+      <data key="d4">-6.9037093</data>
+      <data key="d5">107.6390259</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="10172389256">
+      <data key="d4">-6.9012123</data>
+      <data key="d5">107.6371055</data>
+      <data key="d6">1</data>
+    </node>
+    <node id="12079754490">
+      <data key="d4">-6.902019</data>
+      <data key="d5">107.6396683</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="12079754492">
+      <data key="d4">-6.9016425</data>
+      <data key="d5">107.6396877</data>
+      <data key="d6">3</data>
+    </node>
+    <node id="13623260666">
+      <data key="d4">-6.8984267</data>
+      <data key="d5">107.6369918</data>
+      <data key="d6">3</data>
+    </node>
+    <edge source="1849960023" target="1849960186" id="0">
+      <data key="d7">[174307802, 560631338]</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">177.03966235996492</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d15">LINESTRING (107.6427893 -6.9012498, 107.6428325 -6.9010369, 107.6428197 -6.9009341, 107.6427607 -6.9008489, 107.6426716 -6.9007972, 107.6416719 -6.9005959, 107.6416195 -6.9005864)</data>
+    </edge>
+    <edge source="1849960023" target="5369662954" id="0">
+      <data key="d7">174307802</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">42.88865792118246</data>
+      <data key="d15">LINESTRING (107.6427893 -6.9012498, 107.6427351 -6.9015355, 107.6427138 -6.9016281)</data>
+    </edge>
+    <edge source="1849960023" target="1849960478" id="0">
+      <data key="d7">959167961</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Bekarbon</data>
+      <data key="d10">False</data>
+      <data key="d14">3.5</data>
+      <data key="d11">False</data>
+      <data key="d12">140.6917818233632</data>
+      <data key="d15">LINESTRING (107.6427893 -6.9012498, 107.6421748 -6.9011012, 107.6415472 -6.9009668)</data>
+    </edge>
+    <edge source="1849960027" target="1849960590" id="0">
+      <data key="d7">957445046</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin I</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">40.11512345977757</data>
+    </edge>
+    <edge source="1849960027" target="1849960702" id="0">
+      <data key="d7">320808488</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin I</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">50.285086529050986</data>
+      <data key="d15">LINESTRING (107.6384633 -6.901235, 107.6383828 -6.9010812, 107.638238 -6.9008422)</data>
+    </edge>
+    <edge source="1849960027" target="1849960580" id="0">
+      <data key="d7">812870167</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Iklas</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">126.97697971238259</data>
+      <data key="d15">LINESTRING (107.6384633 -6.901235, 107.6385441 -6.9011931, 107.6386752 -6.9011168, 107.6388562 -6.9009727, 107.639052 -6.9007883, 107.6392921 -6.9005227, 107.6393209 -6.9004874)</data>
+    </edge>
+    <edge source="1849960028" target="5369662966" id="0">
+      <data key="d7">812870171</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">84.3172283758335</data>
+    </edge>
+    <edge source="1849960113" target="1849960370" id="0">
+      <data key="d7">699408432</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">115.68099230771558</data>
+      <data key="d15">LINESTRING (107.6381706 -6.8995177, 107.6378767 -6.8994889, 107.637225 -6.899346, 107.6371418 -6.8993278)</data>
+    </edge>
+    <edge source="1849960186" target="2477162528" id="0">
+      <data key="d7">239945547</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">True</data>
+      <data key="d12">115.42174380416708</data>
+    </edge>
+    <edge source="1849960186" target="1849960478" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">False</data>
+      <data key="d12">43.04499258615738</data>
+    </edge>
+    <edge source="1849960186" target="1849960023" id="0">
+      <data key="d7">[174307802, 560631338]</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">177.03966235996492</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d15">LINESTRING (107.6416195 -6.9005864, 107.6416719 -6.9005959, 107.6426716 -6.9007972, 107.6427607 -6.9008489, 107.6428197 -6.9009341, 107.6428325 -6.9010369, 107.6427893 -6.9012498)</data>
+    </edge>
+    <edge source="1849960186" target="5369662972" id="0">
+      <data key="d7">[560631344, 962597916, 560631343]</data>
+      <data key="d8">['residential', 'living_street']</data>
+      <data key="d13">1</data>
+      <data key="d9">['Gang Suka Bersih', 'Gang Suka Iklas', 'Jalan Bekatonik']</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">306.41230237459916</data>
+      <data key="d15">LINESTRING (107.6416195 -6.9005864, 107.6411819 -6.9004967, 107.6411624 -6.900499, 107.6411496 -6.9005082, 107.6411415 -6.9005264, 107.6411079 -6.9007701, 107.6411016 -6.9007902, 107.6410906 -6.9008064, 107.6410707 -6.900816, 107.6410475 -6.9008176, 107.6410167 -6.9008118, 107.640988 -6.9007965, 107.640963 -6.9007625, 107.6409184 -6.9006874, 107.640888 -6.9006568, 107.6408511 -6.9006294, 107.6407771 -6.9005845, 107.640647 -6.9005132, 107.6404895 -6.9004311, 107.6396284 -6.9000351, 107.6396069 -6.9000375, 107.6395892 -6.9000547, 107.6394859 -6.9002777)</data>
+    </edge>
+    <edge source="1849960202" target="1849960543" id="0">
+      <data key="d7">[1434032832, 556665829]</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d14">['2.5', '3.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">129.95001175654812</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d15">LINESTRING (107.6403741 -6.9034744, 107.6395656 -6.9035785, 107.6394992 -6.9033677, 107.639477 -6.9033007, 107.639455 -6.9032364)</data>
+    </edge>
+    <edge source="1849960213" target="3274560791" id="0">
+      <data key="d7">174307739</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">191.46246542867226</data>
+      <data key="d15">LINESTRING (107.6430829 -6.9053057, 107.6425308 -6.9047362, 107.6421601 -6.9043904, 107.6418823 -6.9040651)</data>
+    </edge>
+    <edge source="1849960213" target="1849960698" id="0">
+      <data key="d7">[174307771, 174307749, 560902926]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">266.35626554916735</data>
+      <data key="d9">Jalan Sekepanjang I</data>
+      <data key="d15">LINESTRING (107.6430829 -6.9053057, 107.6432571 -6.9051107, 107.6432618 -6.9050977, 107.6432582 -6.9050807, 107.6424409 -6.904203, 107.6427063 -6.9038752, 107.642943 -6.9034478)</data>
+    </edge>
+    <edge source="1849960220" target="1849960585" id="0">
+      <data key="d7">174307823</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang III</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">38.888130122708596</data>
+    </edge>
+    <edge source="1849960220" target="1849960384" id="0">
+      <data key="d7">174307840</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang IV</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">38.75152294037524</data>
+    </edge>
+    <edge source="1849960220" target="7702414988" id="0">
+      <data key="d7">699393884</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang III</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">49.675892101303944</data>
+      <data key="d15">LINESTRING (107.6366288 -6.8999563, 107.636915 -6.8998796, 107.6369452 -6.899873, 107.6370639 -6.8998424)</data>
+    </edge>
+    <edge source="1849960227" target="13623260666" id="0">
+      <data key="d7">[1198544273, 4627223]</data>
+      <data key="d8">trunk</data>
+      <data key="d13">4</data>
+      <data key="d9">Jalan PH. H. Mustofa</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">39.479163474043666</data>
+      <data key="d15">LINESTRING (107.63734 -6.8985077, 107.6373036 -6.8984993, 107.637183 -6.8984713, 107.6370818 -6.8984481, 107.6369918 -6.8984267)</data>
+    </edge>
+    <edge source="1849960227" target="1849960370" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">93.84083426989594</data>
+      <data key="d15">LINESTRING (107.63734 -6.8985077, 107.6372005 -6.8990216, 107.6371418 -6.8993278)</data>
+    </edge>
+    <edge source="1849960252" target="1849960468" id="0">
+      <data key="d7">174307834</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sekepanjangan III</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">64.14123461224872</data>
+      <data key="d15">LINESTRING (107.6413297 -6.9016576, 107.6413329 -6.9017055, 107.6413359 -6.9017612, 107.6413473 -6.9018701, 107.641372 -6.9019343, 107.6413812 -6.9019477, 107.6414157 -6.9019979, 107.6415698 -6.902153)</data>
+    </edge>
+    <edge source="1849960252" target="5369662958" id="0">
+      <data key="d7">[575446817, 824539109, 556665870]</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">10.939507763583798</data>
+      <data key="d15">LINESTRING (107.6413297 -6.9016576, 107.6413546 -6.9016572, 107.641391 -6.901655, 107.6414084 -6.9016507, 107.641426 -6.9016417)</data>
+    </edge>
+    <edge source="1849960252" target="5369662888" id="0">
+      <data key="d7">951971822</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">115.59801907759294</data>
+      <data key="d15">LINESTRING (107.6413297 -6.9016576, 107.6413183 -6.9016335, 107.6412945 -6.9016003, 107.6411368 -6.9015492, 107.640772 -6.9013801, 107.6404039 -6.901199)</data>
+    </edge>
+    <edge source="1849960342" target="1849960676" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">53.64527117668563</data>
+    </edge>
+    <edge source="1849960342" target="1849960702" id="0">
+      <data key="d7">556665831</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Terusan Brigjend Katamso</data>
+      <data key="d14">3.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">119.76007373969641</data>
+    </edge>
+    <edge source="1849960342" target="9751301671" id="0">
+      <data key="d7">1111115021</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Lapang Tembak</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">4.3755338747867025</data>
+    </edge>
+    <edge source="1849960342" target="3274539728" id="0">
+      <data key="d7">1225485819</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Terusan Brigjend Katamso</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">12.234243538166032</data>
+    </edge>
+    <edge source="1849960370" target="2493820718" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">48.58149042500611</data>
+      <data key="d15">LINESTRING (107.6371418 -6.8993278, 107.6370169 -6.8993045, 107.6367067 -6.899263)</data>
+    </edge>
+    <edge source="1849960370" target="1849960227" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">93.84083426989594</data>
+      <data key="d15">LINESTRING (107.6371418 -6.8993278, 107.6372005 -6.8990216, 107.63734 -6.8985077)</data>
+    </edge>
+    <edge source="1849960370" target="7702414988" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">57.88690833851901</data>
+      <data key="d15">LINESTRING (107.6371418 -6.8993278, 107.6370907 -6.899616, 107.6370639 -6.8998424)</data>
+    </edge>
+    <edge source="1849960370" target="1849960113" id="0">
+      <data key="d7">699408432</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">115.68099230771557</data>
+      <data key="d15">LINESTRING (107.6371418 -6.8993278, 107.637225 -6.899346, 107.6378767 -6.8994889, 107.6381706 -6.8995177)</data>
+    </edge>
+    <edge source="1849960384" target="1849960220" id="0">
+      <data key="d7">174307840</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang IV</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">38.75152294037524</data>
+    </edge>
+    <edge source="1849960384" target="1849960425" id="0">
+      <data key="d7">320595690</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang IV</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">43.55085621395234</data>
+    </edge>
+    <edge source="1849960384" target="6425989965" id="0">
+      <data key="d7">[560902904, 560902905]</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">77.86246526480097</data>
+      <data key="d15">LINESTRING (107.6365303 -6.8996218, 107.6361137 -6.8995746, 107.636056 -6.8995687, 107.6359937 -6.899605, 107.6359564 -6.89962, 107.6359472 -6.8996855, 107.6359514 -6.8997339)</data>
+    </edge>
+    <edge source="1849960425" target="2493820718" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">29.848673980586558</data>
+    </edge>
+    <edge source="1849960425" target="1849960384" id="0">
+      <data key="d7">320595690</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang IV</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">43.55085621395234</data>
+    </edge>
+    <edge source="1849960425" target="9157282306" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">81.63981314079561</data>
+      <data key="d15">LINESTRING (107.6364372 -6.8992412, 107.6358021 -6.899108, 107.6357136 -6.8990895)</data>
+    </edge>
+    <edge source="1849960468" target="1849960698" id="0">
+      <data key="d7">174307800</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjangan III</data>
+      <data key="d10">False</data>
+      <data key="d14">3</data>
+      <data key="d11">False</data>
+      <data key="d12">216.82882191410667</data>
+      <data key="d15">LINESTRING (107.6415698 -6.902153, 107.6417194 -6.9022484, 107.6417349 -6.9022668, 107.6417406 -6.9022888, 107.6417416 -6.9023121, 107.6417347 -6.9024212, 107.6417356 -6.9024432, 107.6417454 -6.9024639, 107.6420675 -6.9027997, 107.6421049 -6.9028393, 107.6422585 -6.9029522, 107.6424242 -6.9030742, 107.6424562 -6.9030977, 107.6425618 -6.9031828, 107.6426132 -6.9032242, 107.642943 -6.9034478)</data>
+    </edge>
+    <edge source="1849960468" target="1849960252" id="0">
+      <data key="d7">174307834</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sekepanjangan III</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">64.14123461224871</data>
+      <data key="d15">LINESTRING (107.6415698 -6.902153, 107.6414157 -6.9019979, 107.6413812 -6.9019477, 107.641372 -6.9019343, 107.6413473 -6.9018701, 107.6413359 -6.9017612, 107.6413329 -6.9017055, 107.6413297 -6.9016576)</data>
+    </edge>
+    <edge source="1849960468" target="1849960592" id="0">
+      <data key="d7">812870168</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">123.7251171670881</data>
+      <data key="d15">LINESTRING (107.6415698 -6.902153, 107.641272 -6.902317, 107.6405651 -6.9026449)</data>
+    </edge>
+    <edge source="1849960470" target="3274539738" id="0">
+      <data key="d7">174307760</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">95.86251854550027</data>
+    </edge>
+    <edge source="1849960478" target="1849960186" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">True</data>
+      <data key="d12">43.04499258615738</data>
+    </edge>
+    <edge source="1849960478" target="5369662956" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">False</data>
+      <data key="d12">43.6064900561809</data>
+      <data key="d15">LINESTRING (107.6415472 -6.9009668, 107.641507 -6.9012034, 107.6414815 -6.9013535)</data>
+    </edge>
+    <edge source="1849960478" target="1849960023" id="0">
+      <data key="d7">959167961</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Bekarbon</data>
+      <data key="d10">False</data>
+      <data key="d14">3.5</data>
+      <data key="d11">True</data>
+      <data key="d12">140.6917818233632</data>
+      <data key="d15">LINESTRING (107.6415472 -6.9009668, 107.6421748 -6.9011012, 107.6427893 -6.9012498)</data>
+    </edge>
+    <edge source="1849960543" target="1849960623" id="0">
+      <data key="d7">174307837</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">134.7151582026427</data>
+      <data key="d15">LINESTRING (107.639455 -6.9032364, 107.6394224 -6.9031359, 107.6393837 -6.9030024, 107.6393236 -6.9027055, 107.6392622 -6.9024449, 107.6391962 -6.9020538)</data>
+    </edge>
+    <edge source="1849960543" target="5369662843" id="0">
+      <data key="d7">556665828</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo VI</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">99.6383845813436</data>
+      <data key="d15">LINESTRING (107.639455 -6.9032364, 107.6395161 -6.9032254, 107.6403469 -6.9030989)</data>
+    </edge>
+    <edge source="1849960543" target="1849960202" id="0">
+      <data key="d7">[1434032832, 556665829]</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">['2.5', '3.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">129.95001175654812</data>
+      <data key="d15">LINESTRING (107.639455 -6.9032364, 107.639477 -6.9033007, 107.6394992 -6.9033677, 107.6395656 -6.9035785, 107.6403741 -6.9034744)</data>
+    </edge>
+    <edge source="1849960580" target="5369662997" id="0">
+      <data key="d7">1074759632</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">35.944198701511326</data>
+    </edge>
+    <edge source="1849960580" target="1849960027" id="0">
+      <data key="d7">812870167</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Iklas</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">126.97697971238259</data>
+      <data key="d15">LINESTRING (107.6393209 -6.9004874, 107.6392921 -6.9005227, 107.639052 -6.9007883, 107.6388562 -6.9009727, 107.6386752 -6.9011168, 107.6385441 -6.9011931, 107.6384633 -6.901235)</data>
+    </edge>
+    <edge source="1849960580" target="5369662972" id="0">
+      <data key="d7">962597916</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Iklas</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">29.919734845285554</data>
+      <data key="d15">LINESTRING (107.6393209 -6.9004874, 107.6393907 -6.9004139, 107.6394423 -6.9003639, 107.6394578 -6.9003353, 107.6394859 -6.9002777)</data>
+    </edge>
+    <edge source="1849960580" target="1849960702" id="0">
+      <data key="d7">[1010159083, 1179667916]</data>
+      <data key="d8">['living_street', 'residential']</data>
+      <data key="d13">['1', '2']</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">['2', '3.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">137.5415670957034</data>
+      <data key="d15">LINESTRING (107.6393209 -6.9004874, 107.6392565 -6.9004359, 107.63921 -6.9004112, 107.6391721 -6.9004082, 107.6388717 -6.9004133, 107.6387979 -6.9004322, 107.6386798 -6.9005251, 107.638238 -6.9008422)</data>
+    </edge>
+    <edge source="1849960585" target="1849960220" id="0">
+      <data key="d7">174307823</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang III</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">38.888130122708596</data>
+    </edge>
+    <edge source="1849960590" target="1849960027" id="0">
+      <data key="d7">957445046</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin I</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">40.11512345977757</data>
+    </edge>
+    <edge source="1849960590" target="5369663004" id="0">
+      <data key="d7">995446683</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">28.842801633846722</data>
+    </edge>
+    <edge source="1849960590" target="3274539738" id="0">
+      <data key="d7">174307760</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">73.26085804437886</data>
+      <data key="d15">LINESTRING (107.6386596 -6.9015386, 107.6386703 -6.9016016, 107.6386725 -6.9016164, 107.6387917 -6.9021842)</data>
+    </edge>
+    <edge source="1849960592" target="12079754492" id="0">
+      <data key="d7">556665878</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo I</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">159.51999242902892</data>
+      <data key="d15">LINESTRING (107.6405651 -6.9026449, 107.640539 -6.9026216, 107.6405175 -6.9025897, 107.6404797 -6.9025025, 107.640448 -6.9023961, 107.6404086 -6.9022642, 107.6403509 -6.902147, 107.640304 -6.9020737, 107.6401712 -6.9018661, 107.6400867 -6.9017556, 107.6400612 -6.9017356, 107.6400291 -6.9017196, 107.6398882 -6.9016877, 107.6397179 -6.9016444, 107.6396877 -6.9016425)</data>
+    </edge>
+    <edge source="1849960592" target="1849960468" id="0">
+      <data key="d7">812870168</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">123.7251171670881</data>
+      <data key="d15">LINESTRING (107.6405651 -6.9026449, 107.641272 -6.902317, 107.6415698 -6.902153)</data>
+    </edge>
+    <edge source="1849960592" target="3274560795" id="0">
+      <data key="d7">[1434011899, 174307739, 1061629718]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">['2.5', '2']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">205.5708512598724</data>
+      <data key="d15">LINESTRING (107.6405651 -6.9026449, 107.6407706 -6.9028795, 107.6409173 -6.9030514, 107.6409682 -6.9031032, 107.6410856 -6.9032227, 107.6412584 -6.9033915, 107.6415429 -6.9036341, 107.6416729 -6.9037708, 107.6417151 -6.9038302, 107.6418311 -6.9039932)</data>
+    </edge>
+    <edge source="1849960623" target="5369662996" id="0">
+      <data key="d7">[995446683, 174307837]</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">['3', '2.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">45.01120727911239</data>
+      <data key="d15">LINESTRING (107.6391962 -6.9020538, 107.6391727 -6.9019433, 107.6391567 -6.9018388, 107.6391582 -6.9016953, 107.6391561 -6.9016527)</data>
+    </edge>
+    <edge source="1849960623" target="1849960543" id="0">
+      <data key="d7">174307837</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">134.7151582026427</data>
+      <data key="d15">LINESTRING (107.6391962 -6.9020538, 107.6392622 -6.9024449, 107.6393236 -6.9027055, 107.6393837 -6.9030024, 107.6394224 -6.9031359, 107.639455 -6.9032364)</data>
+    </edge>
+    <edge source="1849960623" target="12079754490" id="0">
+      <data key="d7">1225507711</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">52.25912230953449</data>
+      <data key="d15">LINESTRING (107.6391962 -6.9020538, 107.6392471 -6.9020509, 107.6396683 -6.902019)</data>
+    </edge>
+    <edge source="1849960676" target="5369663008" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">7.6326982622807185</data>
+    </edge>
+    <edge source="1849960676" target="1849960342" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">53.64527117668563</data>
+    </edge>
+    <edge source="1849960676" target="9751301666" id="0">
+      <data key="d7">556665941</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang I</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">6.804546684178427</data>
+    </edge>
+    <edge source="1849960698" target="1849960213" id="0">
+      <data key="d7">[174307771, 174307749, 560902926]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sekepanjang I</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">266.35626554916735</data>
+      <data key="d15">LINESTRING (107.642943 -6.9034478, 107.6427063 -6.9038752, 107.6424409 -6.904203, 107.6432582 -6.9050807, 107.6432618 -6.9050977, 107.6432571 -6.9051107, 107.6430829 -6.9053057)</data>
+    </edge>
+    <edge source="1849960698" target="1849960468" id="0">
+      <data key="d7">174307800</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjangan III</data>
+      <data key="d10">False</data>
+      <data key="d14">3</data>
+      <data key="d11">True</data>
+      <data key="d12">216.8288219141067</data>
+      <data key="d15">LINESTRING (107.642943 -6.9034478, 107.6426132 -6.9032242, 107.6425618 -6.9031828, 107.6424562 -6.9030977, 107.6424242 -6.9030742, 107.6422585 -6.9029522, 107.6421049 -6.9028393, 107.6420675 -6.9027997, 107.6417454 -6.9024639, 107.6417356 -6.9024432, 107.6417347 -6.9024212, 107.6417416 -6.9023121, 107.6417406 -6.9022888, 107.6417349 -6.9022668, 107.6417194 -6.9022484, 107.6415698 -6.902153)</data>
+    </edge>
+    <edge source="1849960702" target="1849960342" id="0">
+      <data key="d7">556665831</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Terusan Brigjend Katamso</data>
+      <data key="d14">3.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">119.76007373969641</data>
+    </edge>
+    <edge source="1849960702" target="1849960027" id="0">
+      <data key="d7">320808488</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin I</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">50.285086529050986</data>
+      <data key="d15">LINESTRING (107.638238 -6.9008422, 107.6383828 -6.9010812, 107.6384633 -6.901235)</data>
+    </edge>
+    <edge source="1849960702" target="1849960580" id="0">
+      <data key="d7">[1010159083, 1179667916]</data>
+      <data key="d8">['residential', 'living_street']</data>
+      <data key="d13">['1', '2']</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">['2', '3.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">137.5415670957034</data>
+      <data key="d15">LINESTRING (107.638238 -6.9008422, 107.6386798 -6.9005251, 107.6387979 -6.9004322, 107.6388717 -6.9004133, 107.6391721 -6.9004082, 107.63921 -6.9004112, 107.6392565 -6.9004359, 107.6393209 -6.9004874)</data>
+    </edge>
+    <edge source="2477162528" target="1849960186" id="0">
+      <data key="d7">239945547</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">False</data>
+      <data key="d12">115.42174380416708</data>
+    </edge>
+    <edge source="2493820718" target="1849960425" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">29.848673980586558</data>
+    </edge>
+    <edge source="2493820718" target="1849960370" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">48.58149042500611</data>
+      <data key="d15">LINESTRING (107.6367067 -6.899263, 107.6370169 -6.8993045, 107.6371418 -6.8993278)</data>
+    </edge>
+    <edge source="2493820718" target="2493820719" id="0">
+      <data key="d7">812871235</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">36.15222364027511</data>
+      <data key="d15">LINESTRING (107.6367067 -6.899263, 107.6366999 -6.8990393, 107.6366967 -6.8990104, 107.6366877 -6.8989896, 107.636653 -6.8989539)</data>
+    </edge>
+    <edge source="2493820719" target="2493820718" id="0">
+      <data key="d7">812871235</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">36.15222364027511</data>
+      <data key="d15">LINESTRING (107.636653 -6.8989539, 107.6366877 -6.8989896, 107.6366967 -6.8990104, 107.6366999 -6.8990393, 107.6367067 -6.899263)</data>
+    </edge>
+    <edge source="2493836072" target="6425989965" id="0">
+      <data key="d7">241793175</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">61.12995309044577</data>
+    </edge>
+    <edge source="2493836072" target="7702091980" id="0">
+      <data key="d7">556665833</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">70.75524239096285</data>
+      <data key="d15">LINESTRING (107.6353978 -6.8997473, 107.6351246 -6.8998197, 107.6348095 -6.8999888)</data>
+    </edge>
+    <edge source="3274539728" target="10172389256" id="0">
+      <data key="d7">620792285</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Pramuka 15</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">11.70287978157501</data>
+    </edge>
+    <edge source="3274539728" target="1849960342" id="0">
+      <data key="d7">1225485819</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Terusan Brigjend Katamso</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">12.234243538166032</data>
+    </edge>
+    <edge source="3274539738" target="1849960470" id="0">
+      <data key="d7">174307760</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">95.86251854550027</data>
+    </edge>
+    <edge source="3274539738" target="3274539739" id="0">
+      <data key="d7">320808492</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin III</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">44.92554885533273</data>
+    </edge>
+    <edge source="3274539738" target="1849960590" id="0">
+      <data key="d7">174307760</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">73.26085804437885</data>
+      <data key="d15">LINESTRING (107.6387917 -6.9021842, 107.6386725 -6.9016164, 107.6386703 -6.9016016, 107.6386596 -6.9015386)</data>
+    </edge>
+    <edge source="3274539739" target="3274539738" id="0">
+      <data key="d7">320808492</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin III</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">44.92554885533273</data>
+    </edge>
+    <edge source="3274539739" target="3274539740" id="0">
+      <data key="d7">320808493</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">65.27517550895317</data>
+    </edge>
+    <edge source="3274539739" target="6425989976" id="0">
+      <data key="d7">[1236246109, 320808493, 320808494]</data>
+      <data key="d8">['residential', 'living_street']</data>
+      <data key="d13">1</data>
+      <data key="d14">['3', '2']</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">171.86585588989993</data>
+      <data key="d15">LINESTRING (107.6383863 -6.9022197, 107.6385502 -6.9029948, 107.6385847 -6.9031336, 107.6386409 -6.9032819, 107.6386457 -6.9032946, 107.6387245 -6.9034333, 107.6388213 -6.9035362, 107.6388471 -6.903569, 107.6388794 -6.9036463, 107.6388757 -6.9036591)</data>
+    </edge>
+    <edge source="3274539740" target="3274539739" id="0">
+      <data key="d7">320808493</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">65.27517550895317</data>
+    </edge>
+    <edge source="3274539756" target="6425989976" id="0">
+      <data key="d7">320808494</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">131.03417682332207</data>
+      <data key="d15">LINESTRING (107.6385443 -6.9042614, 107.6385889 -6.9042177, 107.6386043 -6.9041873, 107.6385414 -6.9040635, 107.6384362 -6.903836, 107.6383722 -6.9036795, 107.6383748 -6.9036607, 107.6383917 -6.9036504, 107.6386008 -6.9036656, 107.6388222 -6.9036764, 107.6388632 -6.9036694, 107.6388757 -6.9036591)</data>
+    </edge>
+    <edge source="3274560791" target="3274560795" id="0">
+      <data key="d7">174307739</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">9.790959888617305</data>
+    </edge>
+    <edge source="3274560791" target="3274560795" id="1">
+      <data key="d7">320808833</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">69.48332613075337</data>
+      <data key="d15">LINESTRING (107.6418823 -6.9040651, 107.6418002 -6.9041069, 107.6416411 -6.9041869, 107.6416316 -6.9041874, 107.6416222 -6.9041791, 107.6415963 -6.9041396, 107.6415938 -6.9041245, 107.6415995 -6.9041135, 107.6418311 -6.9039932)</data>
+    </edge>
+    <edge source="3274560791" target="1849960213" id="0">
+      <data key="d7">174307739</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">191.46246542867226</data>
+      <data key="d15">LINESTRING (107.6418823 -6.9040651, 107.6421601 -6.9043904, 107.6425308 -6.9047362, 107.6430829 -6.9053057)</data>
+    </edge>
+    <edge source="3274560795" target="3274560791" id="0">
+      <data key="d7">174307739</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">2.5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">9.790959888617305</data>
+    </edge>
+    <edge source="3274560795" target="3274560791" id="1">
+      <data key="d7">320808833</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">69.48332613075337</data>
+      <data key="d15">LINESTRING (107.6418311 -6.9039932, 107.6415995 -6.9041135, 107.6415938 -6.9041245, 107.6415963 -6.9041396, 107.6416222 -6.9041791, 107.6416316 -6.9041874, 107.6416411 -6.9041869, 107.6418002 -6.9041069, 107.6418823 -6.9040651)</data>
+    </edge>
+    <edge source="3274560795" target="1849960592" id="0">
+      <data key="d7">[174307739, 1061629718, 1434011899]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d16">20</data>
+      <data key="d9">Jalan Sekepanjang 1</data>
+      <data key="d14">['2.5', '2']</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">205.57085125987237</data>
+      <data key="d15">LINESTRING (107.6418311 -6.9039932, 107.6417151 -6.9038302, 107.6416729 -6.9037708, 107.6415429 -6.9036341, 107.6412584 -6.9033915, 107.6410856 -6.9032227, 107.6409682 -6.9031032, 107.6409173 -6.9030514, 107.6407706 -6.9028795, 107.6405651 -6.9026449)</data>
+    </edge>
+    <edge source="5369662843" target="5369662848" id="0">
+      <data key="d7">174307738</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">12.591832949649415</data>
+    </edge>
+    <edge source="5369662843" target="8893689857" id="0">
+      <data key="d7">[174307738, 1225507711]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">141.78308545141437</data>
+      <data key="d15">LINESTRING (107.6403469 -6.9030989, 107.6402777 -6.9027758, 107.6402048 -6.9025128, 107.6401381 -6.9023131, 107.6400893 -6.9022181, 107.6400377 -6.9021393, 107.639966 -6.9020392, 107.6399437 -6.90202, 107.6399088 -6.9020063, 107.6398367 -6.9020063)</data>
+    </edge>
+    <edge source="5369662843" target="1849960543" id="0">
+      <data key="d7">556665828</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo VI</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">99.6383845813436</data>
+      <data key="d15">LINESTRING (107.6403469 -6.9030989, 107.6395161 -6.9032254, 107.639455 -6.9032364)</data>
+    </edge>
+    <edge source="5369662848" target="5369662843" id="0">
+      <data key="d7">174307738</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">12.591832949649415</data>
+    </edge>
+    <edge source="5369662888" target="5369662966" id="0">
+      <data key="d7">1121985044</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">18.392014911280846</data>
+    </edge>
+    <edge source="5369662888" target="5369662961" id="0">
+      <data key="d7">[812870169, 560631341]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">79.1890257565612</data>
+      <data key="d15">LINESTRING (107.6404039 -6.901199, 107.6402963 -6.9014354, 107.6402899 -6.901464, 107.6402993 -6.9014846, 107.6403197 -6.9014989, 107.6405437 -6.9015912, 107.6406681 -6.9016464)</data>
+    </edge>
+    <edge source="5369662888" target="1849960252" id="0">
+      <data key="d7">951971822</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">115.59801907759295</data>
+      <data key="d15">LINESTRING (107.6404039 -6.901199, 107.640772 -6.9013801, 107.6411368 -6.9015492, 107.6412945 -6.9016003, 107.6413183 -6.9016335, 107.6413297 -6.9016576)</data>
+    </edge>
+    <edge source="5369662950" target="5369662951" id="0">
+      <data key="d7">556665867</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Travon</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">33.08571204562864</data>
+      <data key="d15">LINESTRING (107.642965 -6.9019589, 107.6428507 -6.901926, 107.6426723 -6.9018974)</data>
+    </edge>
+    <edge source="5369662951" target="5369662954" id="0">
+      <data key="d7">174307802</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">30.3192704304862</data>
+      <data key="d15">LINESTRING (107.6426723 -6.9018974, 107.6427113 -6.9016717, 107.6427138 -6.9016281)</data>
+    </edge>
+    <edge source="5369662951" target="5369662958" id="0">
+      <data key="d7">[174307802, 560631339, 560631340]</data>
+      <data key="d8">residential</data>
+      <data key="d9">['Jalan Bekamin', 'Jalan Yodkali', 'Jalan Antusin']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">163.0048416347131</data>
+      <data key="d13">2</data>
+      <data key="d14">['5', '4']</data>
+      <data key="d15">LINESTRING (107.6426723 -6.9018974, 107.6426436 -6.9020145, 107.64262 -6.9020292, 107.6425917 -6.9020272, 107.642565 -6.902021, 107.6415056 -6.9017769, 107.6414493 -6.9017609, 107.6414332 -6.9017376, 107.6414276 -6.901697, 107.641426 -6.9016417)</data>
+    </edge>
+    <edge source="5369662951" target="5369662950" id="0">
+      <data key="d7">556665867</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Travon</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">33.08571204562864</data>
+      <data key="d15">LINESTRING (107.6426723 -6.9018974, 107.6428507 -6.901926, 107.642965 -6.9019589)</data>
+    </edge>
+    <edge source="5369662954" target="1849960023" id="0">
+      <data key="d7">174307802</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">42.88865792118246</data>
+      <data key="d15">LINESTRING (107.6427138 -6.9016281, 107.6427351 -6.9015355, 107.6427893 -6.9012498)</data>
+    </edge>
+    <edge source="5369662954" target="5369662951" id="0">
+      <data key="d7">174307802</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Antusin</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">30.3192704304862</data>
+      <data key="d15">LINESTRING (107.6427138 -6.9016281, 107.6427113 -6.9016717, 107.6426723 -6.9018974)</data>
+    </edge>
+    <edge source="5369662954" target="5369662956" id="0">
+      <data key="d7">556665869</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Bekalivron</data>
+      <data key="d10">False</data>
+      <data key="d14">3</data>
+      <data key="d11">True</data>
+      <data key="d12">139.42260136972004</data>
+      <data key="d15">LINESTRING (107.6427138 -6.9016281, 107.6422043 -6.9015093, 107.6416604 -6.9013918, 107.6415112 -6.9013596, 107.6414815 -6.9013535)</data>
+    </edge>
+    <edge source="5369662956" target="5369662958" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">False</data>
+      <data key="d12">32.62680795235377</data>
+    </edge>
+    <edge source="5369662956" target="5369662954" id="0">
+      <data key="d7">556665869</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Bekalivron</data>
+      <data key="d10">False</data>
+      <data key="d14">3</data>
+      <data key="d11">False</data>
+      <data key="d12">139.42260136972007</data>
+      <data key="d15">LINESTRING (107.6414815 -6.9013535, 107.6415112 -6.9013596, 107.6416604 -6.9013918, 107.6422043 -6.9015093, 107.6427138 -6.9016281)</data>
+    </edge>
+    <edge source="5369662956" target="1849960478" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">True</data>
+      <data key="d12">43.6064900561809</data>
+      <data key="d15">LINESTRING (107.6414815 -6.9013535, 107.641507 -6.9012034, 107.6415472 -6.9009668)</data>
+    </edge>
+    <edge source="5369662958" target="5369662956" id="0">
+      <data key="d7">560631340</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Bekamin</data>
+      <data key="d10">False</data>
+      <data key="d14">4</data>
+      <data key="d11">True</data>
+      <data key="d12">32.62680795235377</data>
+    </edge>
+    <edge source="5369662958" target="1849960252" id="0">
+      <data key="d7">[575446817, 824539109, 556665870]</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">10.9395077635838</data>
+      <data key="d15">LINESTRING (107.641426 -6.9016417, 107.6414084 -6.9016507, 107.641391 -6.901655, 107.6413546 -6.9016572, 107.6413297 -6.9016576)</data>
+    </edge>
+    <edge source="5369662958" target="5369662951" id="0">
+      <data key="d7">[174307802, 560631339, 560631340]</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">['Jalan Antusin', 'Jalan Yodkali', 'Jalan Bekamin']</data>
+      <data key="d10">False</data>
+      <data key="d14">['5', '4']</data>
+      <data key="d11">False</data>
+      <data key="d12">163.00484163471313</data>
+      <data key="d15">LINESTRING (107.641426 -6.9016417, 107.6414276 -6.901697, 107.6414332 -6.9017376, 107.6414493 -6.9017609, 107.6415056 -6.9017769, 107.642565 -6.902021, 107.6425917 -6.9020272, 107.64262 -6.9020292, 107.6426436 -6.9020145, 107.6426723 -6.9018974)</data>
+    </edge>
+    <edge source="5369662961" target="5369662888" id="0">
+      <data key="d7">[812870169, 560631341]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">79.1890257565612</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d15">LINESTRING (107.6406681 -6.9016464, 107.6405437 -6.9015912, 107.6403197 -6.9014989, 107.6402993 -6.9014846, 107.6402899 -6.901464, 107.6402963 -6.9014354, 107.6404039 -6.901199)</data>
+    </edge>
+    <edge source="5369662965" target="5369662967" id="0">
+      <data key="d7">556665874</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Damai</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">61.47277844664571</data>
+    </edge>
+    <edge source="5369662965" target="5369662966" id="0">
+      <data key="d7">1121985044</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">31.079452192458746</data>
+    </edge>
+    <edge source="5369662965" target="5369662972" id="0">
+      <data key="d7">556665874</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Damai</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">135.47870851474556</data>
+      <data key="d15">LINESTRING (107.640596 -6.9007972, 107.639907 -6.9004708, 107.6394859 -6.9002777)</data>
+    </edge>
+    <edge source="5369662966" target="1849960028" id="0">
+      <data key="d7">812870171</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">84.3172283758335</data>
+    </edge>
+    <edge source="5369662966" target="5369662965" id="0">
+      <data key="d7">1121985044</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">31.079452192458746</data>
+    </edge>
+    <edge source="5369662966" target="5369662888" id="0">
+      <data key="d7">1121985044</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Tresna</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">18.392014911280846</data>
+    </edge>
+    <edge source="5369662966" target="5369662997" id="0">
+      <data key="d7">1074759632</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">105.42091113047306</data>
+      <data key="d15">LINESTRING (107.6404703 -6.9010473, 107.6399928 -6.9008183, 107.639608 -6.9006399)</data>
+    </edge>
+    <edge source="5369662967" target="5369662965" id="0">
+      <data key="d7">556665874</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Damai</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">61.47277844664571</data>
+    </edge>
+    <edge source="5369662972" target="5369662965" id="0">
+      <data key="d7">556665874</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Damai</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">135.47870851474556</data>
+      <data key="d15">LINESTRING (107.6394859 -6.9002777, 107.639907 -6.9004708, 107.640596 -6.9007972)</data>
+    </edge>
+    <edge source="5369662972" target="1849960186" id="0">
+      <data key="d7">[560631344, 962597916, 560631343]</data>
+      <data key="d8">['living_street', 'residential']</data>
+      <data key="d13">1</data>
+      <data key="d9">['Gang Suka Bersih', 'Gang Suka Iklas', 'Jalan Bekatonik']</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">306.4123023745992</data>
+      <data key="d15">LINESTRING (107.6394859 -6.9002777, 107.6395892 -6.9000547, 107.6396069 -6.9000375, 107.6396284 -6.9000351, 107.6404895 -6.9004311, 107.640647 -6.9005132, 107.6407771 -6.9005845, 107.6408511 -6.9006294, 107.640888 -6.9006568, 107.6409184 -6.9006874, 107.640963 -6.9007625, 107.640988 -6.9007965, 107.6410167 -6.9008118, 107.6410475 -6.9008176, 107.6410707 -6.900816, 107.6410906 -6.9008064, 107.6411016 -6.9007902, 107.6411079 -6.9007701, 107.6411415 -6.9005264, 107.6411496 -6.9005082, 107.6411624 -6.900499, 107.6411819 -6.9004967, 107.6416195 -6.9005864)</data>
+    </edge>
+    <edge source="5369662972" target="1849960580" id="0">
+      <data key="d7">962597916</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Iklas</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">29.91973484528555</data>
+      <data key="d15">LINESTRING (107.6394859 -6.9002777, 107.6394578 -6.9003353, 107.6394423 -6.9003639, 107.6393907 -6.9004139, 107.6393209 -6.9004874)</data>
+    </edge>
+    <edge source="5369662996" target="12079754492" id="0">
+      <data key="d7">556665878</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo I</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">59.81042247266874</data>
+      <data key="d15">LINESTRING (107.6391561 -6.9016527, 107.6393008 -6.9016823, 107.6394108 -6.9016957, 107.6394748 -6.9016883, 107.6396643 -6.9016411, 107.6396877 -6.9016425)</data>
+    </edge>
+    <edge source="5369662996" target="5369663004" id="0">
+      <data key="d7">995446683</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">32.2149226001195</data>
+      <data key="d15">LINESTRING (107.6391561 -6.9016527, 107.6391554 -6.9016074, 107.6391501 -6.901597, 107.6391442 -6.9015923, 107.6391372 -6.9015891, 107.63892 -6.9015599)</data>
+    </edge>
+    <edge source="5369662996" target="1849960623" id="0">
+      <data key="d7">[995446683, 174307837]</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">['3', '2.5']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">45.0112072791124</data>
+      <data key="d15">LINESTRING (107.6391561 -6.9016527, 107.6391582 -6.9016953, 107.6391567 -6.9018388, 107.6391727 -6.9019433, 107.6391962 -6.9020538)</data>
+    </edge>
+    <edge source="5369662997" target="1849960580" id="0">
+      <data key="d7">1074759632</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">35.944198701511326</data>
+    </edge>
+    <edge source="5369662997" target="5369663004" id="0">
+      <data key="d7">[556665880, 1225492887]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Amal</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">134.13267085538553</data>
+      <data key="d15">LINESTRING (107.639608 -6.9006399, 107.6394095 -6.9008249, 107.6392391 -6.9010126, 107.639052 -6.9011831, 107.638983 -6.901243, 107.6389481 -6.9012776, 107.638922 -6.9013116, 107.6389179 -6.9013655, 107.6389197 -6.9015306, 107.63892 -6.9015599)</data>
+    </edge>
+    <edge source="5369662997" target="5369662966" id="0">
+      <data key="d7">1074759632</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Suka Indah</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">105.42091113047306</data>
+      <data key="d15">LINESTRING (107.639608 -6.9006399, 107.6399928 -6.9008183, 107.6404703 -6.9010473)</data>
+    </edge>
+    <edge source="5369663004" target="1849960590" id="0">
+      <data key="d7">995446683</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">28.842801633846722</data>
+    </edge>
+    <edge source="5369663004" target="5369662996" id="0">
+      <data key="d7">995446683</data>
+      <data key="d8">residential</data>
+      <data key="d13">1</data>
+      <data key="d9">Jalan Sukarajin II</data>
+      <data key="d14">3</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">32.2149226001195</data>
+      <data key="d15">LINESTRING (107.63892 -6.9015599, 107.6391372 -6.9015891, 107.6391442 -6.9015923, 107.6391501 -6.901597, 107.6391554 -6.9016074, 107.6391561 -6.9016527)</data>
+    </edge>
+    <edge source="5369663004" target="5369662997" id="0">
+      <data key="d7">[556665880, 1225492887]</data>
+      <data key="d8">living_street</data>
+      <data key="d9">Gang Suka Amal</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">134.13267085538553</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d15">LINESTRING (107.63892 -6.9015599, 107.6389197 -6.9015306, 107.6389179 -6.9013655, 107.638922 -6.9013116, 107.6389481 -6.9012776, 107.638983 -6.901243, 107.639052 -6.9011831, 107.6392391 -6.9010126, 107.6394095 -6.9008249, 107.639608 -6.9006399)</data>
+    </edge>
+    <edge source="5369663008" target="5369663168" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">31.46171660462311</data>
+    </edge>
+    <edge source="5369663008" target="1849960676" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">7.6326982622807185</data>
+    </edge>
+    <edge source="5369663008" target="9751301665" id="0">
+      <data key="d7">556665882</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang I</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">6.11562475173984</data>
+    </edge>
+    <edge source="5369663168" target="5369663008" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">31.46171660462311</data>
+    </edge>
+    <edge source="5369663168" target="9751301664" id="0">
+      <data key="d7">556665943</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang II</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">7.0860409553967045</data>
+    </edge>
+    <edge source="5369663168" target="7702414988" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">47.25158412541309</data>
+      <data key="d15">LINESTRING (107.6370177 -6.9002647, 107.6370331 -6.9000971, 107.6370437 -6.8999768, 107.6370639 -6.8998424)</data>
+    </edge>
+    <edge source="6425989965" target="2493836072" id="0">
+      <data key="d7">241793175</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">61.12995309044577</data>
+    </edge>
+    <edge source="6425989965" target="1849960384" id="0">
+      <data key="d7">[560902904, 560902905]</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">77.86246526480097</data>
+      <data key="d15">LINESTRING (107.6359514 -6.8997339, 107.6359472 -6.8996855, 107.6359564 -6.89962, 107.6359937 -6.899605, 107.636056 -6.8995687, 107.6361137 -6.8995746, 107.6365303 -6.8996218)</data>
+    </edge>
+    <edge source="6425989965" target="8414654966" id="0">
+      <data key="d7">906124112</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">86.21976950401209</data>
+      <data key="d15">LINESTRING (107.6359514 -6.8997339, 107.6359816 -6.8997438, 107.636003 -6.8997532, 107.6360212 -6.8997685, 107.6360372 -6.8997871, 107.6360594 -6.899843, 107.6361264 -6.9000755, 107.6361533 -6.9002715, 107.6361596 -6.9003481, 107.6361633 -6.9004439)</data>
+    </edge>
+    <edge source="6425989976" target="3274539756" id="0">
+      <data key="d7">320808494</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">131.0341768233221</data>
+      <data key="d15">LINESTRING (107.6388757 -6.9036591, 107.6388632 -6.9036694, 107.6388222 -6.9036764, 107.6386008 -6.9036656, 107.6383917 -6.9036504, 107.6383748 -6.9036607, 107.6383722 -6.9036795, 107.6384362 -6.903836, 107.6385414 -6.9040635, 107.6386043 -6.9041873, 107.6385889 -6.9042177, 107.6385443 -6.9042614)</data>
+    </edge>
+    <edge source="6425989976" target="3274539739" id="0">
+      <data key="d7">[320808493, 1236246109, 320808494]</data>
+      <data key="d8">['living_street', 'residential']</data>
+      <data key="d13">1</data>
+      <data key="d14">['3', '2']</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">171.86585588989993</data>
+      <data key="d15">LINESTRING (107.6388757 -6.9036591, 107.6388794 -6.9036463, 107.6388471 -6.903569, 107.6388213 -6.9035362, 107.6387245 -6.9034333, 107.6386457 -6.9032946, 107.6386409 -6.9032819, 107.6385847 -6.9031336, 107.6385502 -6.9029948, 107.6383863 -6.9022197)</data>
+    </edge>
+    <edge source="6425989976" target="9784407724" id="0">
+      <data key="d7">1065397717</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">18.03415510922007</data>
+      <data key="d15">LINESTRING (107.6388757 -6.9036591, 107.6389213 -6.9036927, 107.6389622 -6.9037007, 107.6389951 -6.9037007, 107.6390259 -6.9037093)</data>
+    </edge>
+    <edge source="7702091980" target="2493836072" id="0">
+      <data key="d7">556665833</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">70.75524239096285</data>
+      <data key="d15">LINESTRING (107.6348095 -6.8999888, 107.6351246 -6.8998197, 107.6353978 -6.8997473)</data>
+    </edge>
+    <edge source="7702414988" target="1849960370" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">57.88690833851901</data>
+      <data key="d15">LINESTRING (107.6370639 -6.8998424, 107.6370907 -6.899616, 107.6371418 -6.8993278)</data>
+    </edge>
+    <edge source="7702414988" target="5369663168" id="0">
+      <data key="d7">174307768</data>
+      <data key="d8">tertiary</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang Raya</data>
+      <data key="d14">5</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">47.25158412541309</data>
+      <data key="d15">LINESTRING (107.6370639 -6.8998424, 107.6370437 -6.8999768, 107.6370331 -6.9000971, 107.6370177 -6.9002647)</data>
+    </edge>
+    <edge source="7702414988" target="1849960220" id="0">
+      <data key="d7">699393884</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang III</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">49.675892101303944</data>
+      <data key="d15">LINESTRING (107.6370639 -6.8998424, 107.6369452 -6.899873, 107.636915 -6.8998796, 107.6366288 -6.8999563)</data>
+    </edge>
+    <edge source="7702414988" target="8414633653" id="0">
+      <data key="d7">824870737</data>
+      <data key="d8">residential</data>
+      <data key="d9">Gang Suka Tertib</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">163.5994684568692</data>
+      <data key="d15">LINESTRING (107.6370639 -6.8998424, 107.6372075 -6.899807, 107.6373592 -6.8997715, 107.6374156 -6.8997149, 107.637441 -6.8997122, 107.6376301 -6.8998171, 107.6376519 -6.8998543, 107.6376767 -6.9003147, 107.6376811 -6.900323, 107.6376902 -6.9003297, 107.6377035 -6.9003333, 107.6378145 -6.90035, 107.6378343 -6.9003463, 107.6378433 -6.9003307, 107.6378639 -6.9001702)</data>
+    </edge>
+    <edge source="8414633650" target="8414633653" id="0">
+      <data key="d7">906119514</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">85.5813208705066</data>
+      <data key="d15">LINESTRING (107.6386383 -6.9002065, 107.6380578 -6.9001784, 107.6378639 -6.9001702)</data>
+    </edge>
+    <edge source="8414633653" target="9153752979" id="0">
+      <data key="d7">824870737</data>
+      <data key="d8">residential</data>
+      <data key="d9">Gang Suka Tertib</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">46.058590756063985</data>
+    </edge>
+    <edge source="8414633653" target="7702414988" id="0">
+      <data key="d7">824870737</data>
+      <data key="d8">residential</data>
+      <data key="d9">Gang Suka Tertib</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">163.5994684568692</data>
+      <data key="d15">LINESTRING (107.6378639 -6.9001702, 107.6378433 -6.9003307, 107.6378343 -6.9003463, 107.6378145 -6.90035, 107.6377035 -6.9003333, 107.6376902 -6.9003297, 107.6376811 -6.900323, 107.6376767 -6.9003147, 107.6376519 -6.8998543, 107.6376301 -6.8998171, 107.637441 -6.8997122, 107.6374156 -6.8997149, 107.6373592 -6.8997715, 107.6372075 -6.899807, 107.6370639 -6.8998424)</data>
+    </edge>
+    <edge source="8414633653" target="8414633650" id="0">
+      <data key="d7">906119514</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">85.5813208705066</data>
+      <data key="d15">LINESTRING (107.6378639 -6.9001702, 107.6380578 -6.9001784, 107.6386383 -6.9002065)</data>
+    </edge>
+    <edge source="8414654966" target="6425989965" id="0">
+      <data key="d7">906124112</data>
+      <data key="d8">residential</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">86.2197695040121</data>
+      <data key="d15">LINESTRING (107.6361633 -6.9004439, 107.6361596 -6.9003481, 107.6361533 -6.9002715, 107.6361264 -6.9000755, 107.6360594 -6.899843, 107.6360372 -6.8997871, 107.6360212 -6.8997685, 107.636003 -6.8997532, 107.6359816 -6.8997438, 107.6359514 -6.8997339)</data>
+    </edge>
+    <edge source="8893689856" target="8893689857" id="0">
+      <data key="d7">961455148</data>
+      <data key="d8">living_street</data>
+      <data key="d9">Gang Suka Teguh</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">12.11978691038294</data>
+    </edge>
+    <edge source="8893689857" target="8893689856" id="0">
+      <data key="d7">961455148</data>
+      <data key="d8">living_street</data>
+      <data key="d9">Gang Suka Teguh</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">12.11978691038294</data>
+    </edge>
+    <edge source="8893689857" target="12079754490" id="0">
+      <data key="d7">1225507711</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">18.64311418267316</data>
+    </edge>
+    <edge source="8893689857" target="5369662843" id="0">
+      <data key="d7">[174307738, 1225507711]</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">141.7830854514144</data>
+      <data key="d15">LINESTRING (107.6398367 -6.9020063, 107.6399088 -6.9020063, 107.6399437 -6.90202, 107.639966 -6.9020392, 107.6400377 -6.9021393, 107.6400893 -6.9022181, 107.6401381 -6.9023131, 107.6402048 -6.9025128, 107.6402777 -6.9027758, 107.6403469 -6.9030989)</data>
+    </edge>
+    <edge source="9153752979" target="8414633653" id="0">
+      <data key="d7">824870737</data>
+      <data key="d8">residential</data>
+      <data key="d9">Gang Suka Tertib</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">46.058590756063985</data>
+    </edge>
+    <edge source="9157282306" target="1849960425" id="0">
+      <data key="d7">174307755</data>
+      <data key="d8">residential</data>
+      <data key="d13">2</data>
+      <data key="d9">Jalan Sukasenang VI</data>
+      <data key="d14">4</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">81.63981314079561</data>
+      <data key="d15">LINESTRING (107.6357136 -6.8990895, 107.6358021 -6.899108, 107.6364372 -6.8992412)</data>
+    </edge>
+    <edge source="9751301664" target="5369663168" id="0">
+      <data key="d7">556665943</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang II</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">7.0860409553967045</data>
+    </edge>
+    <edge source="9751301665" target="5369663008" id="0">
+      <data key="d7">556665882</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang I</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">6.11562475173984</data>
+    </edge>
+    <edge source="9751301666" target="1849960676" id="0">
+      <data key="d7">556665941</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Sukasenang I</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">6.804546684178427</data>
+    </edge>
+    <edge source="9751301671" target="1849960342" id="0">
+      <data key="d7">1111115021</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Lapang Tembak</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">4.3755338747867025</data>
+    </edge>
+    <edge source="9784407724" target="6425989976" id="0">
+      <data key="d7">1065397717</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">18.03415510922007</data>
+      <data key="d15">LINESTRING (107.6390259 -6.9037093, 107.6389951 -6.9037007, 107.6389622 -6.9037007, 107.6389213 -6.9036927, 107.6388757 -6.9036591)</data>
+    </edge>
+    <edge source="10172389256" target="3274539728" id="0">
+      <data key="d7">620792285</data>
+      <data key="d8">residential</data>
+      <data key="d9">Jalan Pramuka 15</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">11.70287978157501</data>
+    </edge>
+    <edge source="12079754490" target="8893689857" id="0">
+      <data key="d7">1225507711</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">18.64311418267316</data>
+    </edge>
+    <edge source="12079754490" target="1849960623" id="0">
+      <data key="d7">1225507711</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo II</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">52.25912230953449</data>
+      <data key="d15">LINESTRING (107.6396683 -6.902019, 107.6392471 -6.9020509, 107.6391962 -6.9020538)</data>
+    </edge>
+    <edge source="12079754490" target="12079754492" id="0">
+      <data key="d7">1304404752</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">41.92020569747893</data>
+      <data key="d15">LINESTRING (107.6396683 -6.902019, 107.639674 -6.901891, 107.6396877 -6.9016425)</data>
+    </edge>
+    <edge source="12079754492" target="1849960592" id="0">
+      <data key="d7">556665878</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo I</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">159.51999242902886</data>
+      <data key="d15">LINESTRING (107.6396877 -6.9016425, 107.6397179 -6.9016444, 107.6398882 -6.9016877, 107.6400291 -6.9017196, 107.6400612 -6.9017356, 107.6400867 -6.9017556, 107.6401712 -6.9018661, 107.640304 -6.9020737, 107.6403509 -6.902147, 107.6404086 -6.9022642, 107.640448 -6.9023961, 107.6404797 -6.9025025, 107.6405175 -6.9025897, 107.640539 -6.9026216, 107.6405651 -6.9026449)</data>
+    </edge>
+    <edge source="12079754492" target="5369662996" id="0">
+      <data key="d7">556665878</data>
+      <data key="d8">living_street</data>
+      <data key="d13">1</data>
+      <data key="d9">Gang Sastrodihardjo I</data>
+      <data key="d14">2</data>
+      <data key="d10">False</data>
+      <data key="d11">True</data>
+      <data key="d12">59.81042247266873</data>
+      <data key="d15">LINESTRING (107.6396877 -6.9016425, 107.6396643 -6.9016411, 107.6394748 -6.9016883, 107.6394108 -6.9016957, 107.6393008 -6.9016823, 107.6391561 -6.9016527)</data>
+    </edge>
+    <edge source="12079754492" target="12079754490" id="0">
+      <data key="d7">1304404752</data>
+      <data key="d8">living_street</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">41.92020569747893</data>
+      <data key="d15">LINESTRING (107.6396877 -6.9016425, 107.639674 -6.901891, 107.6396683 -6.902019)</data>
+    </edge>
+    <edge source="13623260666" target="1849960227" id="0">
+      <data key="d7">[1198544273, 4627223]</data>
+      <data key="d8">trunk</data>
+      <data key="d13">4</data>
+      <data key="d9">Jalan PH. H. Mustofa</data>
+      <data key="d10">False</data>
+      <data key="d11">False</data>
+      <data key="d12">39.479163474043666</data>
+      <data key="d15">LINESTRING (107.6369918 -6.8984267, 107.6370818 -6.8984481, 107.637183 -6.8984713, 107.6373036 -6.8984993, 107.63734 -6.8985077)</data>
+    </edge>
+    <data key="d0">2026-12-18 09:14:48</data>
+    <data key="d1">OSMnx 2.2.0</data>
+    <data key="d2">epsg:4326</data>
+    <data key="d3">True</data>
+  </graph>
+</graphml>

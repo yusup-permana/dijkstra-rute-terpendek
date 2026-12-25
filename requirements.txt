@@ -1,0 +1,10 @@
+osmnx
+networkx
+streamlit
+folium
+streamlit-folium
+matplotlib
+scikit-learn
+requests
+streamlit-js-eval
+streamlit-searchbox
