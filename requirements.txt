@@ -2,8 +2,11 @@ osmnx
 networkx
 streamlit
 folium
+branca
 streamlit-folium
 matplotlib
+numpy
+shapely
 scikit-learn
 requests
 streamlit-js-eval

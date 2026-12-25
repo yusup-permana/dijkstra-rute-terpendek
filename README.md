@@ -82,7 +82,7 @@ dijkstra-rute-terpendek/
 ### 1. Clone Repositori & Buat Virtual Environment
 
 ```bash
-git clone <url-repositori-anda>
+git clone https://github.com/yusup-permana/dijkstra-rute-terpendek.git
 cd dijkstra-rute-terpendek
 python -m venv .venv
 ```
